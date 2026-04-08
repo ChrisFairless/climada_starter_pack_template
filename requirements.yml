@@ -1,0 +1,6 @@
+channels:
+  - conda-forge
+dependencies:
+  - pip
+  - climada>=6.1.0<7.0.0
+  - notebook
